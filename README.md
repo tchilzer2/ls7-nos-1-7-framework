@@ -1,3 +1,19 @@
+> **Status: archived and superseded (November 2026).**
+> This repository is the exploratory record of the earliest phase of my work (April–July 2026), kept unchanged
+> below for the historical record. It mixes elementary number theory (the cyclic number 142857 and the decimal
+> expansions of 1/p) with interpretive, physical and theological proposals. Those proposals are not research
+> results, and much of the arithmetic here is classical rather than new. The claims about large language models
+> made here ("intent topology", reduction of "semantic entropy", context stabilization) were not supported by
+> later controlled experiments and should not be relied on.
+>
+> The current, checkable work is:
+> - **[full-reptend-node-constraints](https://github.com/tchilzer2/full-reptend-node-constraints)**: definitions,
+>   a symmetry theorem with proof, and computational certificates for two-state node constructions.
+> - **[integer-period-position-encodings](https://github.com/tchilzer2/integer-period-position-encodings)**:
+>   pre-registered transformer benchmarks of integer-period positional encodings, including negative results.
+
+---
+
 ***Go here for the LS7 NOS Executive Summary:
 https://github.com/tchilzer2/ls7-nos-1-7-framework/blob/main/LS7_NOS_Executive_Summary.md***
 
